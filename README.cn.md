@@ -48,12 +48,12 @@ x install systeroid
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 1 | 0 | 4 | 0 |
-| last60d | 2026-10-22 | 0 | 0 | 1 | 0 | 4 | 0 |
-| 90d | 2026-09-22 | 0 | 0 | 1 | 0 | 4 | 0 |
-| last180d | 2026-06-24 | 0 | 2 | 1 | 0 | 10 | 4 |
-| 360d | 2025-12-26 | 0 | 2 | 3 | 0 | 10 | 4 |
-| last720d | 2024-12-31 | 1 | 6 | 6 | 2 | 11 | 21 |
+| 30d | 2026-11-22 | 0 | 0 | 1 | 0 | 3 | 0 |
+| last60d | 2026-10-23 | 0 | 0 | 1 | 0 | 4 | 0 |
+| 90d | 2026-09-23 | 0 | 0 | 1 | 0 | 4 | 0 |
+| last180d | 2026-06-25 | 0 | 2 | 1 | 0 | 10 | 4 |
+| 360d | 2025-12-27 | 0 | 2 | 3 | 0 | 10 | 4 |
+| last720d | 2025-01-01 | 1 | 6 | 6 | 2 | 11 | 21 |
 
 ## Release 资产
 
@@ -99,16 +99,6 @@ x install systeroid
 | [systeroid-0.4.6-x86_64-unknown-linux-musl_all-features.tar.gz.sha512](https://github.com/orhun/systeroid/releases/download/v0.4.6/systeroid-0.4.6-x86_64-unknown-linux-musl_all-features.tar.gz.sha512) | 192 B | `native/linux/x64/musl` |
 | [systeroid-0.4.6-x86_64-unknown-linux-musl_all-features.tar.gz.sig](https://github.com/orhun/systeroid/releases/download/v0.4.6/systeroid-0.4.6-x86_64-unknown-linux-musl_all-features.tar.gz.sig) | 566 B | `native/linux/x64/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/systeroid) 上共有 **48** 个发行版报告此项目。**29** 个 ✅ 已是最新上游版本，**19** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `0.4.6` | ✅ latest |
-| Nix unstable | `0.4.6` | ✅ latest |
-| Alpine edge | `0.4.6` | ✅ latest |
-
 ## 改进这些数据
 
 systeroid 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `systeroid` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -118,4 +108,4 @@ systeroid 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T05:52:47Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T06:57:22Z._
