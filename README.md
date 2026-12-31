@@ -48,12 +48,12 @@ Total: **4,306** lines of code across **40** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 1 | 0 | 1 | 2 | 1 |
-| last60d | 2026-10-31 | 0 | 1 | 0 | 1 | 3 | 1 |
-| 90d | 2026-10-01 | 0 | 1 | 0 | 1 | 3 | 1 |
-| last180d | 2026-07-03 | 0 | 3 | 0 | 1 | 9 | 5 |
-| 360d | 2026-01-04 | 0 | 3 | 0 | 1 | 9 | 5 |
-| last720d | 2025-01-09 | 1 | 7 | 5 | 3 | 10 | 22 |
+| 30d | 2026-12-01 | 0 | 1 | 0 | 1 | 2 | 1 |
+| last60d | 2026-11-01 | 0 | 1 | 0 | 1 | 3 | 1 |
+| 90d | 2026-10-02 | 0 | 1 | 0 | 1 | 3 | 1 |
+| last180d | 2026-07-04 | 0 | 3 | 0 | 1 | 9 | 5 |
+| 360d | 2026-01-05 | 0 | 3 | 0 | 1 | 9 | 5 |
+| last720d | 2025-01-10 | 1 | 7 | 5 | 3 | 10 | 22 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for systeroid lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:48:02Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:47:25Z._
