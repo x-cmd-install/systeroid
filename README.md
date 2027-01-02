@@ -38,7 +38,7 @@ Total: **4,306** lines of code across **40** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,477 · **Forks**: 29 · **Open issues**: 29 · **Contributors**: 8
+- **Stars**: 1,476 · **Forks**: 29 · **Open issues**: 29 · **Contributors**: 8
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **4,306** lines of code across **40** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 1 | 0 | 1 | 2 | 1 |
-| last60d | 2026-11-02 | 0 | 1 | 0 | 1 | 3 | 1 |
-| 90d | 2026-10-03 | 0 | 1 | 0 | 1 | 3 | 1 |
-| last180d | 2026-07-05 | 0 | 3 | 0 | 1 | 9 | 5 |
-| 360d | 2026-01-06 | 0 | 3 | 0 | 1 | 9 | 5 |
-| last720d | 2025-01-11 | 1 | 7 | 5 | 3 | 10 | 22 |
+| 30d | 2026-12-03 | 0 | 1 | 0 | 1 | 2 | 1 |
+| last60d | 2026-11-03 | 0 | 1 | 0 | 1 | 3 | 1 |
+| 90d | 2026-10-04 | 0 | 1 | 0 | 1 | 3 | 1 |
+| last180d | 2026-07-06 | 0 | 3 | 0 | 1 | 9 | 5 |
+| 360d | 2026-01-07 | 0 | 3 | 0 | 1 | 9 | 5 |
+| last720d | 2025-01-12 | 1 | 7 | 5 | 3 | 10 | 22 |
 
 ## Release assets
 
@@ -99,6 +99,16 @@ Total: **4,306** lines of code across **40** files in the top 5 languages.
 | [systeroid-0.4.6-x86_64-unknown-linux-musl_all-features.tar.gz.sha512](https://github.com/orhun/systeroid/releases/download/v0.4.6/systeroid-0.4.6-x86_64-unknown-linux-musl_all-features.tar.gz.sha512) | 192 B | `native/linux/x64/musl` |
 | [systeroid-0.4.6-x86_64-unknown-linux-musl_all-features.tar.gz.sig](https://github.com/orhun/systeroid/releases/download/v0.4.6/systeroid-0.4.6-x86_64-unknown-linux-musl_all-features.tar.gz.sig) | 566 B | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **48** distros on [repology.org](https://repology.org/project/systeroid). **29** are ✅ on the latest upstream release, **19** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.4.6` | ✅ latest |
+| Nix unstable | `0.4.6` | ✅ latest |
+| Alpine edge | `0.4.6` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for systeroid lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `systeroid` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -108,4 +118,4 @@ Install metadata for systeroid lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:13:03Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:43:47Z._
